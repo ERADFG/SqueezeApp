@@ -16,6 +16,21 @@
  "posted": [],
  "log": [
   {
+   "t": "2026-11-28T20:39:54.658Z",
+   "level": "info",
+   "msg": "No eligible pins in the queue"
+  },
+  {
+   "t": "2026-11-28T20:39:54.658Z",
+   "level": "info",
+   "msg": "Learned your niche from 22 pins (0 added to the queue)"
+  },
+  {
+   "t": "2026-11-28T20:39:47.893Z",
+   "level": "info",
+   "msg": "Batch started (up to 5 pins, 240s budget)"
+  },
+  {
    "t": "2026-11-28T12:33:37.027Z",
    "level": "info",
    "msg": "No eligible pins in the queue"
@@ -277,131 +292,131 @@
   }
  ],
  "learned": {
-  "at": "2026-11-28T12:33:37.025Z",
-  "pinsScanned": 21,
+  "at": "2026-11-28T20:39:54.656Z",
+  "pinsScanned": 22,
   "keywords": [
    {
     "w": "interactink",
     "weight": 1
    },
    {
-    "w": "community",
-    "weight": 0.735
-   },
-   {
     "w": "summer",
-    "weight": 0.588
+    "weight": 0.676
    },
    {
-    "w": "outfit",
-    "weight": 0.441
-   },
-   {
-    "w": "actually",
-    "weight": 0.441
+    "w": "community",
+    "weight": 0.676
    },
    {
     "w": "outfits",
-    "weight": 0.324
+    "weight": 0.432
    },
    {
     "w": "style",
+    "weight": 0.432
+   },
+   {
+    "w": "edit",
+    "weight": 0.405
+   },
+   {
+    "w": "tease",
+    "weight": 0.405
+   },
+   {
+    "w": "skin",
+    "weight": 0.405
+   },
+   {
+    "w": "steal",
+    "weight": 0.405
+   },
+   {
+    "w": "glances",
+    "weight": 0.405
+   },
+   {
+    "w": "slay",
+    "weight": 0.405
+   },
+   {
+    "w": "outfits tease",
+    "weight": 0.405
+   },
+   {
+    "w": "tease skin",
+    "weight": 0.405
+   },
+   {
+    "w": "skin steal",
+    "weight": 0.405
+   },
+   {
+    "w": "steal glances",
+    "weight": 0.405
+   },
+   {
+    "w": "glances slay",
+    "weight": 0.405
+   },
+   {
+    "w": "outfit",
+    "weight": 0.405
+   },
+   {
+    "w": "actually",
+    "weight": 0.405
+   },
+   {
+    "w": "hard",
+    "weight": 0.324
+   },
+   {
+    "w": "estate",
+    "weight": 0.324
+   },
+   {
+    "w": "summer edit",
+    "weight": 0.324
+   },
+   {
+    "w": "edit outfits",
+    "weight": 0.324
+   },
+   {
+    "w": "slay hard",
+    "weight": 0.324
+   },
+   {
+    "w": "hard style",
+    "weight": 0.324
+   },
+   {
+    "w": "style estate",
     "weight": 0.324
    },
    {
     "w": "female",
-    "weight": 0.294
+    "weight": 0.27
    },
    {
     "w": "female outfit",
-    "weight": 0.294
+    "weight": 0.27
    },
    {
     "w": "outfit summer",
-    "weight": 0.294
+    "weight": 0.27
    },
    {
     "w": "tank",
-    "weight": 0.294
-   },
-   {
-    "w": "edit",
-    "weight": 0.294
-   },
-   {
-    "w": "tease",
-    "weight": 0.294
-   },
-   {
-    "w": "skin",
-    "weight": 0.294
-   },
-   {
-    "w": "steal",
-    "weight": 0.294
-   },
-   {
-    "w": "glances",
-    "weight": 0.294
-   },
-   {
-    "w": "slay",
-    "weight": 0.294
-   },
-   {
-    "w": "outfits tease",
-    "weight": 0.294
-   },
-   {
-    "w": "tease skin",
-    "weight": 0.294
-   },
-   {
-    "w": "skin steal",
-    "weight": 0.294
-   },
-   {
-    "w": "steal glances",
-    "weight": 0.294
-   },
-   {
-    "w": "glances slay",
-    "weight": 0.294
+    "weight": 0.27
    },
    {
     "w": "metrics",
-    "weight": 0.294
-   },
-   {
-    "w": "vanity",
-    "weight": 0.294
-   },
-   {
-    "w": "weekly",
-    "weight": 0.294
-   },
-   {
-    "w": "versus",
-    "weight": 0.294
-   },
-   {
-    "w": "guidelines",
-    "weight": 0.294
-   },
-   {
-    "w": "works",
-    "weight": 0.294
-   },
-   {
-    "w": "community guidelines",
-    "weight": 0.294
-   },
-   {
-    "w": "anonymous",
-    "weight": 0.294
+    "weight": 0.27
    }
   ]
  },
- "learnTried": "2026-11-28T12:33:37.025Z",
+ "learnTried": "2026-11-28T20:39:54.656Z",
  "account": null
 }
