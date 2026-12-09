@@ -16,6 +16,21 @@
  "posted": [],
  "log": [
   {
+   "t": "2026-12-09T05:22:28.129Z",
+   "level": "info",
+   "msg": "No eligible pins in the queue"
+  },
+  {
+   "t": "2026-12-09T05:22:28.129Z",
+   "level": "info",
+   "msg": "Learned your niche from 22 pins (0 added to the queue)"
+  },
+  {
+   "t": "2026-12-09T05:22:22.013Z",
+   "level": "info",
+   "msg": "Batch started (up to 5 pins, 240s budget)"
+  },
+  {
    "t": "2026-12-08T21:00:01.363Z",
    "level": "info",
    "msg": "No eligible pins in the queue"
@@ -617,7 +632,7 @@
   }
  ],
  "learned": {
-  "at": "2026-12-08T21:00:01.361Z",
+  "at": "2026-12-09T05:22:28.127Z",
   "pinsScanned": 22,
   "keywords": [
    {
@@ -742,6 +757,6 @@
    }
   ]
  },
- "learnTried": "2026-12-08T21:00:01.361Z",
+ "learnTried": "2026-12-09T05:22:28.127Z",
  "account": null
 }
