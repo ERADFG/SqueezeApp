@@ -16,6 +16,16 @@
  "posted": [],
  "log": [
   {
+   "t": "2026-12-17T18:45:02.135Z",
+   "level": "info",
+   "msg": "No eligible pins in the queue"
+  },
+  {
+   "t": "2026-12-17T18:45:02.132Z",
+   "level": "info",
+   "msg": "Batch started (up to 5 pins, 240s budget)"
+  },
+  {
    "t": "2026-12-17T13:52:51.029Z",
    "level": "info",
    "msg": "No eligible pins in the queue"
