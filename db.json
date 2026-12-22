@@ -1,6 +1,6 @@
 {
  "settings": {
-  "running": true,
+  "running": false,
   "intervalSeconds": 10,
   "dailyCap": 0,
   "likesAbove": 10,
@@ -15,6 +15,21 @@
  "queue": [],
  "posted": [],
  "log": [
+  {
+   "t": "2026-12-22T19:30:33.458Z",
+   "level": "error",
+   "msg": "Bot stopped. Fix the problem above, then start it again"
+  },
+  {
+   "t": "2026-12-22T19:30:33.458Z",
+   "level": "error",
+   "msg": "Pinterest 401: Authentication failed."
+  },
+  {
+   "t": "2026-12-22T19:30:33.115Z",
+   "level": "info",
+   "msg": "Batch started (up to 5 pins, 240s budget)"
+  },
   {
    "t": "2026-12-22T12:17:27.352Z",
    "level": "info",
@@ -999,21 +1014,6 @@
    "t": "2026-11-26T11:40:06.575Z",
    "level": "info",
    "msg": "Batch started (up to 5 pins, 240s budget)"
-  },
-  {
-   "t": "2026-11-26T02:32:42.908Z",
-   "level": "info",
-   "msg": "No eligible pins in the queue"
-  },
-  {
-   "t": "2026-11-26T02:32:42.908Z",
-   "level": "info",
-   "msg": "Learned your niche from 22 pins (0 added to the queue)"
-  },
-  {
-   "t": "2026-11-26T02:32:36.750Z",
-   "level": "info",
-   "msg": "Batch started (up to 5 pins, 240s budget)"
   }
  ],
  "learned": {
@@ -1142,6 +1142,6 @@
    }
   ]
  },
- "learnTried": "2026-12-22T12:17:27.349Z",
+ "learnTried": "2026-12-22T19:30:33.117Z",
  "account": null
 }
