@@ -1,6 +1,6 @@
 {
  "settings": {
-  "running": false,
+  "running": true,
   "intervalSeconds": 10,
   "dailyCap": 0,
   "likesAbove": 10,
@@ -15,6 +15,16 @@
  "queue": [],
  "posted": [],
  "log": [
+  {
+   "t": "2026-12-31T02:00:37.568Z",
+   "level": "info",
+   "msg": "No eligible pins in the queue"
+  },
+  {
+   "t": "2026-12-31T02:00:37.566Z",
+   "level": "info",
+   "msg": "Batch started (up to 5 pins, 240s budget)"
+  },
   {
    "t": "2026-12-30T21:30:26.326Z",
    "level": "error",
@@ -1004,16 +1014,6 @@
    "t": "2026-12-09T05:22:22.013Z",
    "level": "info",
    "msg": "Batch started (up to 5 pins, 240s budget)"
-  },
-  {
-   "t": "2026-12-08T21:00:01.363Z",
-   "level": "info",
-   "msg": "No eligible pins in the queue"
-  },
-  {
-   "t": "2026-12-08T21:00:01.362Z",
-   "level": "info",
-   "msg": "Learned your niche from 22 pins (0 added to the queue)"
   }
  ],
  "learned": {
